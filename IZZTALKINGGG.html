@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iztalking | Reindhel Dimla's Gaming Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0710; --panel:#150d1f; --pink:#ff1fb4; --purple:#a21cd6; --violet:#6a2bd9;
+  --text:#ffffff; --muted:#c9b8dc; --coin:#ffb703;
+  --pix:'Press Start 2P',monospace; --body:'Poppins',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.6;
+  background-image:repeating-radial-gradient(ellipse at 50% 120%,transparent 0 22px,rgba(162,28,214,.12) 23px 24px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coin);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:clamp(.6rem,3vw,2rem);
+  flex-wrap:wrap;padding:.9rem 1rem;background:rgba(11,7,16,.92);border-bottom:2px solid var(--purple)}
+nav a{font-family:var(--pix);font-size:.62rem;text-decoration:none;color:var(--muted);padding:.4rem .5rem}
+nav a:hover{color:var(--pink)}
+
+section{max-width:980px;margin:0 auto;padding:4.5rem 1.25rem}
+
+/* hero */
+.hero{text-align:center;position:relative;padding-top:3.5rem}
+.spark{position:absolute;color:var(--pink);font-size:1.6rem;animation:tw 2.4s steps(2) infinite}
+.s1{top:1.5rem;left:6%}.s2{top:.5rem;right:10%;animation-delay:.6s}.s3{top:5rem;right:4%;animation-delay:1.2s}
+@keyframes tw{50%{opacity:.25}}
+.kicker{font-family:var(--pix);font-size:.7rem;color:var(--muted);margin-bottom:1rem}
+h1{font-family:var(--body);font-weight:800;line-height:.95;letter-spacing:.02em;font-size:clamp(3.4rem,15vw,8.5rem)}
+.outline{display:block;color:transparent;-webkit-text-stroke:3px #fff}
+.fill{display:block;background:linear-gradient(90deg,var(--pink),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.badge{display:inline-block;margin:1.8rem 0 1.4rem;font-family:var(--pix);font-size:clamp(.7rem,2.6vw,1.1rem);
+  background:var(--pink);color:#fff;padding:.9rem 1.4rem;
+  box-shadow:0 0 0 4px #1a0626,0 0 0 8px var(--pink),0 0 28px rgba(255,31,180,.55)}
+.intro{max-width:620px;margin:0 auto 2rem;color:var(--muted);font-size:1.05rem}
+.btn{display:inline-block;font-family:var(--pix);font-size:.68rem;text-decoration:none;color:#fff;
+  background:linear-gradient(90deg,var(--pink),var(--purple));padding:1rem 1.4rem;border:3px solid #fff;margin:.35rem}
+.btn.alt{background:transparent;border-color:var(--pink)}
+.btn:hover{transform:translateY(-3px)}
+
+/* hero card */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;margin-top:3.5rem;text-align:left}
+.shot{aspect-ratio:1;border-radius:18px;display:grid;place-items:center;
+  background:radial-gradient(circle at 30% 20%,#ff5fd0,#6a2bd9 55%,#1a0b3a)}
+.shot svg{width:78%}
+.feature h2{font-size:.85rem;font-weight:800}
+.feature .tag{font-size:1.35rem;font-weight:700;line-height:1.25;margin:.3rem 0 1rem}
+.feature .tag b{color:var(--pink)}
+.coins{display:flex;gap:.35rem;margin-bottom:.6rem}
+.coins i{width:18px;height:18px;border-radius:50%;background:var(--coin);border:2px solid #b36b00}
+.big{font-family:var(--body);font-weight:800;font-size:clamp(3.5rem,12vw,6rem);line-height:1;color:var(--pink)}
+.big small{font-size:.35em;color:#fff;margin-left:.2rem}
+
+/* headings */
+h2.title{font-family:var(--pix);font-size:clamp(1rem,3.5vw,1.6rem);margin-bottom:1.6rem;line-height:1.5}
+h2.title span{color:var(--pink)}
+.lead{color:var(--muted);max-width:720px;font-size:1.05rem}
+.lead strong{color:#fff}
+
+/* projects */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.card{background:var(--panel);border:3px solid var(--purple);padding:1.5rem;box-shadow:6px 6px 0 var(--pink)}
+.card h3{font-family:var(--pix);font-size:.72rem;line-height:1.7;margin-bottom:1rem;color:#fff}
+.card p{font-size:.92rem;color:var(--muted);margin-bottom:.6rem}
+.card p b{color:var(--pink)}
+
+/* contact */
+.contact{text-align:center}
+.mail{display:inline-block;font-family:var(--pix);font-size:clamp(.6rem,2.4vw,.9rem);color:#fff;text-decoration:none;
+  background:var(--pink);padding:1rem 1.4rem;box-shadow:0 0 0 4px #1a0626,0 0 0 8px var(--pink);word-break:break-all}
+
+/* pixel ground */
+footer{position:relative;margin-top:2rem;padding:5rem 1rem 1.2rem;text-align:center;font-size:.8rem;color:var(--muted)}
+.pipe{position:absolute;bottom:2.6rem;right:14%;width:56px;height:70px;background:var(--pink);border:4px solid #7a0b57}
+.pipe::before{content:"";position:absolute;top:-16px;left:-9px;width:66px;height:18px;background:var(--pink);border:4px solid #7a0b57}
+.tree{position:absolute;bottom:2.6rem;left:12%;width:0;height:0;border:16px solid transparent;border-bottom:34px solid #1f9d4a;border-top:0}
+.ground{position:absolute;left:0;right:0;bottom:0;height:1.9rem;
+  background:repeating-linear-gradient(90deg,#b04a1c 0 28px,#7a2e10 28px 32px);border-top:4px solid #d9742e}
+
+@media(max-width:700px){.feature{grid-template-columns:1fr;text-align:center}.coins{justify-content:center}.outline{-webkit-text-stroke-width:2px}}
+@media(prefers-reduced-motion:reduce){.spark{animation:none}.btn:hover{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main>
+<!-- HOME -->
+<section id="home" class="hero">
+  <span class="spark s1" aria-hidden="true">✦</span>
+  <span class="spark s2" aria-hidden="true">✦</span>
+  <span class="spark s3" aria-hidden="true">✦</span>
+
+  <p class="kicker">Reindhel's gaming portfolio</p>
+  <h1><span class="outline">IZ</span><span class="fill">TALKING</span></h1>
+  <div class="badge">"UYYY!!, Matikkkk"</div>
+
+  <p class="intro">Hey! I'm Reindhel, a Cebu-based gamer with a passion for fast-paced multiplayer battles and strategic tower defense. Whether I'm grinding ranked matches in <em>Mobile Legends</em> or optimizing unit setups in <em>Anime Adventures</em>, I love diving deep into game mechanics, teamwork, and the competitive thrill of every session.</p>
+  <p class="intro"><strong>Drop your IGN or send a squad invite, let's team up and run a few games!</strong></p>
+
+  <a class="btn" href="#projects">View my work</a>
+  <a class="btn alt" href="#contact">Squad invite</a>
+
+  <div class="feature">
+    <div class="shot" role="img" aria-label="Illustration of a game controller">
+      <svg viewBox="0 0 200 130" aria-hidden="true">
+        <path d="M45 30h110c22 0 36 26 40 62 2 16-14 26-28 12l-18-20H51L33 104c-14 14-30 4-28-12 4-36 18-62 40-62z" fill="#1a0b3a" stroke="#ff5fd0" stroke-width="4"/>
+        <rect x="52" y="48" width="12" height="32" fill="#fff"/><rect x="42" y="58" width="32" height="12" fill="#fff"/>
+        <circle cx="140" cy="52" r="8" fill="#ff1fb4"/><circle cx="160" cy="64" r="8" fill="#ffb703"/>
+        <circle cx="140" cy="76" r="8" fill="#6ee7ff"/><circle cx="120" cy="64" r="8" fill="#a21cd6"/>
+      </svg>
+    </div>
+    <div>
+      <h2>RANKED GRINDER</h2>
+      <p class="tag">Play <b>more.</b><br>Team up <b>better.</b></p>
+      <div class="coins" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="big">GG<small>WP</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="title">About <span>Iztalking</span></h2>
+  <p class="lead">Hi! I'm <strong>Reindhel John R. Dimla</strong>, a Cebu-based gamer and content creator behind <strong>Iztalking</strong>. What started as a hobby grinding competitive matches turned into a space to share gameplay highlights, meta breakdowns, and strategy guides with fellow players. I'm all about clean mechanics, smart resource management, and building a chill community where gamers can view my work, swap tips, and team up.</p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="title">Projects <span>/ Work</span></h2>
+  <div class="grid">
+    <article class="card">
+      <h3>School Theater Play Adaptation</h3>
+      <p><b>Description:</b> Performed in a dramatic stage adaptation for an English project that earned the top section score and was selected for a school-wide showcase.</p>
+      <p><b>Role:</b> Stage performer and cast member contributing to a top-scoring ensemble production.</p>
+      <p><b>Tools used:</b> Live stage performance, script adaptation, and rehearsal coordination.</p>
+    </article>
+    <article class="card">
+      <h3>Home Apple Wine Fermentation Experiment</h3>
+      <p><b>Description:</b> Hands-on home winemaking experiment fermenting apple wine inside glass bottles.</p>
+      <p><b>Role:</b> Solo experimenter managing the fermentation setup and bottle conditioning.</p>
+      <p><b>Tools used:</b> Glass fermentation bottles and basic home-brewing ingredients.</p>
+    </article>
+    <article class="card">
+      <h3>Distance Running &amp; Cardio Training Logs</h3>
+      <p><b>Description:</b> Outdoor distance running and cardio conditioning routine spanning shorter 2.03 km runs up to 11.08 km routes.</p>
+      <p><b>Role:</b> Runner tracking workout frequency, pacing, and distance milestones.</p>
+      <p><b>Tools used:</b> Strava app and outdoor running routes.</p>
+    </article>
+    <article class="card">
+      <h3>Video Editing &amp; Visual Design Projects</h3>
+      <p><b>Description:</b> Edited videos and designed visual presentations for academic and creative projects.</p>
+      <p><b>Role:</b> Video editor and visual layout creator.</p>
+      <p><b>Tools used:</b> CapCut and Canva.</p>
+    </article>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2 class="title">Let's <span>team up</span></h2>
+  <p class="lead" style="margin:0 auto 1.8rem">Drop your IGN or send a squad invite by email.</p>
+  <a class="mail" href="mailto:Reindheljohn123@gmail.com">Reindheljohn123@gmail.com</a>
+</section>
+</main>
+
+<footer>
+  <span class="tree" aria-hidden="true"></span>
+  <span class="pipe" aria-hidden="true"></span>
+  <p>© 2026 Iztalking | Reindhel John R. Dimla, Cebu</p>
+  <div class="ground" aria-hidden="true"></div>
+</footer>
+
+</body>
+</html>
